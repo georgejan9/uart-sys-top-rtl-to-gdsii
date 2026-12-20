@@ -1,0 +1,40 @@
+current_design SYS_TOP
+
+clock -name REF_CLK -period 20 -waveform {0 10} -domain d0
+
+clock -name UART_CLK -period 271.267 -waveform {0 135.633} -domain d1
+
+clock -name TX_CLK -period 8680.555 -waveform {0 4340.278} -domain d1
+
+clock -name RX_CLK -period 271.267 -waveform {0 135.633} -domain d1
+
+clock -name GATED_CLK_wire -period 20 -waveform {0 10} -domain d0
+
+
+
+
+#Active Low Async Reset (RST)
+reset -name RST -value 0 -async
+
+
+
+abstract_port -ports RX_IN    -clock UART_CLK
+
+abstract_port -ports TX_OUT     -clock UART_CLK
+
+abstract_port -ports PARITY_ERROR  -clock UART_CLK
+
+abstract_port -ports STOP_ERROR -clock UART_CLK
+
+abstract_port -ports RST -clock REF_CLK
+
+
+set_case_analysis -name SYS_CTRL_inst.clk_div_en -value 1
+
+
+quasi_static -name SYS_TOP.regfile_inst.REG2
+quasi_static -name SYS_TOP.regfile_inst.REG3
+
+
+cdc_attribute -unrelated  {SYS_TOP.RX_OUT_V_wire SYS_TOP.ASYNC_FIFO_inst.r_ptr}
+
