@@ -1,0 +1,239 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYS_TOP
+Version: O-2018.06-SP1
+Date   : Fri Oct  9 12:56:10 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: regfile_inst/regfile_reg[1][4]
+              (rising edge-triggered flip-flop clocked by REF_CLK_NAME)
+  Endpoint: ALU_inst/ALU_OUT_reg[0]
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK_NAME (rise edge)                          0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  regfile_inst/regfile_reg[1][4]/CK (DFFRQX1M)            0.00       0.00 r
+  regfile_inst/regfile_reg[1][4]/Q (DFFRQX1M)             0.59       0.59 f
+  U1290/Y (CLKINVX1M)                                     0.25       0.84 r
+  U1328/Y (NAND4XLM)                                      0.34       1.18 f
+  U1001/Y (NOR3XLM)                                       0.46       1.64 r
+  U1518/Y (AOI21XLM)                                      0.10       1.74 f
+  U1519/Y (NOR2XLM)                                       0.15       1.89 r
+  U1520/Y (CLKINVX1M)                                     0.09       1.98 f
+  U1521/Y (NAND2XLM)                                      0.10       2.08 r
+  U1524/Y (OAI21XLM)                                      0.11       2.19 f
+  U1525/Y (NAND2XLM)                                      0.09       2.28 r
+  U999/Y (NOR2XLM)                                        0.08       2.36 f
+  U1011/Y (NOR2XLM)                                       0.23       2.59 r
+  U1535/Y (NAND2XLM)                                      0.11       2.70 f
+  U1536/Y (NOR2XLM)                                       0.15       2.85 r
+  U1537/Y (AOI21XLM)                                      0.07       2.92 f
+  U1053/Y (NOR2XLM)                                       0.34       3.25 r
+  U1587/Y (NAND2XLM)                                      0.13       3.38 f
+  U1588/Y (NAND2XLM)                                      0.14       3.52 r
+  U1589/Y (CLKINVX1M)                                     0.08       3.60 f
+  U1605/Y (OAI21XLM)                                      0.23       3.83 r
+  U1042/Y (AOI21XLM)                                      0.13       3.95 f
+  U998/Y (NOR2XLM)                                        0.43       4.39 r
+  U1609/Y (MXI2XLM)                                       0.27       4.66 r
+  U1019/Y (NAND2XLM)                                      0.17       4.83 f
+  U1629/Y (OAI21XLM)                                      0.22       5.05 r
+  U1630/Y (AOI21XLM)                                      0.08       5.13 f
+  U1054/Y (OAI21XLM)                                      0.60       5.73 r
+  U1654/Y (MXI2XLM)                                       0.28       6.01 r
+  U1665/Y (NAND2XLM)                                      0.17       6.18 f
+  U1667/Y (OAI21XLM)                                      0.22       6.40 r
+  U1668/Y (AOI21XLM)                                      0.10       6.50 f
+  U997/Y (OAI21XLM)                                       0.66       7.16 r
+  U1687/Y (NAND2XLM)                                      0.15       7.31 f
+  U1688/Y (NAND2XLM)                                      0.18       7.49 r
+  U1689/Y (CLKINVX1M)                                     0.07       7.56 f
+  U1693/Y (OAI21XLM)                                      0.22       7.78 r
+  U1710/Y (AOI21XLM)                                      0.16       7.94 f
+  U996/Y (OA21XLM)                                        0.37       8.31 f
+  U1736/Y (CLKINVX1M)                                     0.23       8.54 r
+  U1759/Y (MX2XLM)                                        0.32       8.86 f
+  U1760/Y (NOR2XLM)                                       0.18       9.04 r
+  U1777/Y (OAI21XLM)                                      0.12       9.17 f
+  U1781/Y (AOI21XLM)                                      0.16       9.33 r
+  U1782/Y (OAI21XLM)                                      0.11       9.44 f
+  U1824/Y (AO21XLM)                                       0.28       9.73 f
+  ALU_inst/ALU_OUT_reg[0]/D (DFFRQX1M)                    0.00       9.73 f
+  data arrival time                                                  9.73
+
+  clock ALU_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  ALU_inst/ALU_OUT_reg[0]/CK (DFFRQX1M)                   0.00      19.80 r
+  library setup time                                     -0.14      19.66
+  data required time                                                19.66
+  --------------------------------------------------------------------------
+  data required time                                                19.66
+  data arrival time                                                 -9.73
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.94
+
+
+  Startpoint: SYS_CTRL_inst/current_state_reg[2]
+              (rising edge-triggered flip-flop clocked by REF_CLK_NAME)
+  Endpoint: regfile_inst/regfile_reg[5][2]
+            (rising edge-triggered flip-flop clocked by REF_CLK_NAME)
+  Path Group: REF_CLK_NAME
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK_NAME (rise edge)                          0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  SYS_CTRL_inst/current_state_reg[2]/CK (DFFRQX1M)        0.00       0.00 r
+  SYS_CTRL_inst/current_state_reg[2]/Q (DFFRQX1M)         0.51       0.51 r
+  U1117/Y (CLKINVX1M)                                     0.15       0.67 f
+  U1118/Y (NOR3XLM)                                       0.38       1.05 r
+  U1119/Y (NAND2XLM)                                      0.24       1.29 f
+  U1231/Y (NAND2XLM)                                      0.21       1.50 r
+  U1232/Y (CLKINVX1M)                                     0.12       1.62 f
+  U2166/Y (NOR3X2M)                                       0.85       2.47 r
+  U2167/Y (NAND2XLM)                                      0.30       2.77 f
+  U2177/Y (NOR2XLM)                                       0.79       3.56 r
+  U2181/Y (AOI2BB2XLM)                                    0.27       3.83 r
+  regfile_inst/regfile_reg[5][2]/D (DFFRQX1M)             0.00       3.83 r
+  data arrival time                                                  3.83
+
+  clock REF_CLK_NAME (rise edge)                         20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  regfile_inst/regfile_reg[5][2]/CK (DFFRQX1M)            0.00      19.80 r
+  library setup time                                     -0.33      19.47
+  data required time                                                19.47
+  --------------------------------------------------------------------------
+  data required time                                                19.47
+  data arrival time                                                 -3.83
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.64
+
+
+  Startpoint: RX_IN (input port clocked by RX_CLK)
+  Endpoint: UART_TOP_inst/UART_RX_INST/edge_bit_counter_inst/edge_cnt_reg[5]
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   54.25      54.25 r
+  RX_IN (in)                                              0.04      54.29 r
+  U1166/Y (NOR3XLM)                                       0.08      54.37 f
+  U1167/Y (OAI21XLM)                                      0.19      54.56 r
+  U1168/Y (CLKINVX1M)                                     0.11      54.67 f
+  U1174/Y (NOR2XLM)                                       0.25      54.92 r
+  U1179/Y (NAND2XLM)                                      0.21      55.14 f
+  U1180/Y (CLKINVX1M)                                     0.16      55.30 r
+  U1921/Y (NAND3XLM)                                      0.16      55.45 f
+  U1924/Y (OAI32XLM)                                      0.41      55.86 r
+  UART_TOP_inst/UART_RX_INST/edge_bit_counter_inst/edge_cnt_reg[5]/D (DFFRQX1M)
+                                                          0.00      55.86 r
+  data arrival time                                                 55.86
+
+  clock RX_CLK (rise edge)                              271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  UART_TOP_inst/UART_RX_INST/edge_bit_counter_inst/edge_cnt_reg[5]/CK (DFFRQX1M)
+                                                          0.00     271.07 r
+  library setup time                                     -0.39     270.68
+  data required time                                               270.68
+  --------------------------------------------------------------------------
+  data required time                                               270.68
+  data arrival time                                                -55.86
+  --------------------------------------------------------------------------
+  slack (MET)                                                      214.82
+
+
+  Startpoint: UART_TOP_inst/UART_TX_INST/FSM_inst/current_state_reg[2]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: TX_OUT (output port clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  UART_TOP_inst/UART_TX_INST/FSM_inst/current_state_reg[2]/CK (DFFRQX1M)
+                                                          0.00       0.00 r
+  UART_TOP_inst/UART_TX_INST/FSM_inst/current_state_reg[2]/Q (DFFRQX1M)
+                                                          0.44       0.44 r
+  U1363/Y (CLKINVX1M)                                     0.09       0.53 f
+  U1364/Y (NAND2XLM)                                      0.12       0.65 r
+  U1396/Y (AOI21XLM)                                      0.12       0.77 f
+  U994/Y (OAI2BB2X4M)                                     0.73       1.50 r
+  TX_OUT (out)                                            0.00       1.50 r
+  data arrival time                                                  1.50
+
+  clock TX_CLK (rise edge)                             8680.56    8680.56
+  clock network delay (ideal)                             0.00    8680.56
+  clock uncertainty                                      -0.20    8680.36
+  output external delay                               -1736.11    6944.25
+  data required time                                              6944.25
+  --------------------------------------------------------------------------
+  data required time                                              6944.25
+  data arrival time                                                 -1.50
+  --------------------------------------------------------------------------
+  slack (MET)                                                     6942.75
+
+
+  Startpoint: Integer_Clock_Divider_inst_2/counter_reg[2]
+              (rising edge-triggered flip-flop clocked by UART_CLK_NAME)
+  Endpoint: Integer_Clock_Divider_inst_2/counter_reg[1]
+            (rising edge-triggered flip-flop clocked by UART_CLK_NAME)
+  Path Group: UART_CLK_NAME
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK_NAME (rise edge)                         0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  Integer_Clock_Divider_inst_2/counter_reg[2]/CK (DFFRX1M)
+                                                          0.00       0.00 r
+  Integer_Clock_Divider_inst_2/counter_reg[2]/Q (DFFRX1M)
+                                                          0.54       0.54 f
+  Integer_Clock_Divider_inst_2/U4/Y (NOR3XLM)             0.26       0.80 r
+  Integer_Clock_Divider_inst_2/U56/Y (AOI31XLM)           0.11       0.91 f
+  Integer_Clock_Divider_inst_2/U57/Y (AOI222XLM)          0.56       1.47 r
+  Integer_Clock_Divider_inst_2/U8/Y (AOI222XLM)           0.27       1.73 f
+  Integer_Clock_Divider_inst_2/U58/Y (AOI222XLM)          0.51       2.24 r
+  Integer_Clock_Divider_inst_2/U60/Y (OAI21XLM)           0.16       2.41 f
+  Integer_Clock_Divider_inst_2/U61/Y (AOI211XLM)          0.40       2.80 r
+  Integer_Clock_Divider_inst_2/U62/Y (CLKINVX1M)          0.23       3.03 f
+  Integer_Clock_Divider_inst_2/U71/Y (AOI221XLM)          0.28       3.31 r
+  Integer_Clock_Divider_inst_2/counter_reg[1]/D (DFFRX1M)
+                                                          0.00       3.31 r
+  data arrival time                                                  3.31
+
+  clock UART_CLK_NAME (rise edge)                       271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  Integer_Clock_Divider_inst_2/counter_reg[1]/CK (DFFRX1M)
+                                                          0.00     271.07 r
+  library setup time                                     -0.29     270.78
+  data required time                                               270.78
+  --------------------------------------------------------------------------
+  data required time                                               270.78
+  data arrival time                                                 -3.31
+  --------------------------------------------------------------------------
+  slack (MET)                                                      267.47
+
+
+1

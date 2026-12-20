@@ -1,0 +1,43 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : SYS_TOP
+Version: O-2018.06-SP1
+Date   : Fri Oct  9 12:59:38 2026
+****************************************
+
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/ICer/Labs/George_Jan_System_Backend/std_cells/libs/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+SYS_TOP                                3.16e-02    0.200 1.07e+07    0.243 100.0
+  CLK_GATE_inst (CLK_GATE)             1.86e-03 4.71e-03 3.71e+04 6.61e-03   2.7
+  Integer_Clock_Divider_inst_2 (Integer_Clock_Divider_test_1)
+                                       9.50e-06 5.97e-04 3.27e+05 9.33e-04   0.4
+  Integer_Clock_Divider_inst_1 (Integer_Clock_Divider_test_0)
+                                       6.51e-06 3.01e-04 1.74e+05 4.82e-04   0.2
+1

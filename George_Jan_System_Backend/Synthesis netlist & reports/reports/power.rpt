@@ -1,0 +1,40 @@
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : SYS_TOP
+Version: O-2018.06-SP1
+Date   : Fri Oct  9 12:56:10 2026
+****************************************
+
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/ICer/Labs/George_Jan_System_Backend/std_cells/libs/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+SYS_TOP                                4.60e-03    0.201 9.35e+06    0.215 100.0
+  CLK_GATE_inst (CLK_GATE)             1.45e-03 4.63e-03 3.71e+04 6.12e-03   2.9
+  Integer_Clock_Divider_inst_2 (Integer_Clock_Divider_0)
+                                       1.47e-05 6.58e-04 3.07e+05 9.80e-04   0.5
+  Integer_Clock_Divider_inst_1 (Integer_Clock_Divider_1)
+                                       1.83e-04 3.39e-04 1.65e+05 6.86e-04   0.3
+1

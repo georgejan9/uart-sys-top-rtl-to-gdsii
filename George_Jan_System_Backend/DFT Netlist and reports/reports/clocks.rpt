@@ -1,0 +1,36 @@
+ 
+****************************************
+Report : clocks
+Design : SYS_TOP
+Version: O-2018.06-SP1
+Date   : Fri Oct  9 12:59:38 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+ALU_CLK         20.00   {0 10}              G d       {CLK_GATE_inst/GATED_CLK}
+DFT_CLK_NAME   100.00   {0 50}              d         {scan_clk}
+REF_CLK_NAME    20.00   {0 10}              d         {REF_CLK}
+RX_CLK         271.27   {0 135.634}         G d       {Integer_Clock_Divider_inst_1/o_div_clk}
+TX_CLK        8680.56   {0 4340.28}         G d       {Integer_Clock_Divider_inst_2/o_div_clk}
+UART_CLK_NAME  271.27   {0 135.634}         d         {UART_CLK}
+--------------------------------------------------------------------------------
+
+Generated     Master         Generated      Master         Waveform
+Clock         Source         Source         Clock          Modification
+--------------------------------------------------------------------------------
+ALU_CLK       REF_CLK        {CLK_GATE_inst/GATED_CLK}
+                                            REF_CLK_NAME   divide_by(1)
+RX_CLK        UART_CLK       {Integer_Clock_Divider_inst_1/o_div_clk}
+                                            UART_CLK_NAME  divide_by(1)
+TX_CLK        UART_CLK       {Integer_Clock_Divider_inst_2/o_div_clk}
+                                            UART_CLK_NAME  divide_by(32)
+--------------------------------------------------------------------------------
+1
