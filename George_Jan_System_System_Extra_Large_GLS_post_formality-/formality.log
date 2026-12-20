@@ -1,0 +1,46 @@
+Info:  Net Ref:/WORK/SYS_TOP/SO[3] is undriven.
+Info:  Net Ref:/WORK/SYS_TOP/SO[2] is undriven.
+Info:  Net Ref:/WORK/SYS_TOP/SO[1] is undriven.
+Info:  Net Ref:/WORK/SYS_TOP/SO[0] is undriven.
+Info:  SVF Operation 108 (Line: 666) - ungroup.  Status: accepted
+Info:  SVF Operation 109 (Line: 670) - ungroup.  Status: accepted
+Info:  SVF Operation 110 (Line: 674) - ungroup.  Status: accepted
+Info:  SVF Operation 111 (Line: 678) - ungroup.  Status: accepted
+Info:  SVF Operation 112 (Line: 682) - ungroup.  Status: accepted
+Info:  SVF Operation 113 (Line: 686) - ungroup.  Status: accepted
+Info:  SVF Operation 114 (Line: 690) - ungroup.  Status: accepted
+Info:  SVF Operation 115 (Line: 694) - ungroup.  Status: accepted
+Info:  SVF Operation 116 (Line: 698) - ungroup.  Status: accepted
+Info:  SVF Operation 117 (Line: 702) - ungroup.  Status: accepted
+Info:  SVF Operation 118 (Line: 706) - ungroup.  Status: accepted
+Info:  SVF Operation 119 (Line: 710) - ungroup.  Status: accepted
+Info:  SVF Operation 120 (Line: 714) - ungroup.  Status: accepted
+Info:  SVF Operation 121 (Line: 718) - ungroup.  Status: accepted
+Info:  SVF Operation 122 (Line: 722) - ungroup.  Status: accepted
+Info:  SVF Operation 123 (Line: 726) - ungroup.  Status: accepted
+Info:  SVF Operation 124 (Line: 730) - ungroup.  Status: accepted
+Info:  SVF Operation 125 (Line: 734) - ungroup.  Status: accepted
+Info:  SVF Operation 126 (Line: 738) - ungroup.  Status: accepted
+Info:  SVF Operation 127 (Line: 742) - ungroup.  Status: accepted
+Info:  SVF Operation 128 (Line: 746) - ungroup.  Status: accepted
+Info:  SVF Operation 129 (Line: 750) - ungroup.  Status: accepted
+Info:  SVF Operation 130 (Line: 754) - ungroup.  Status: accepted
+Info:  SVF Operation 131 (Line: 758) - ungroup.  Status: accepted
+Info:  SVF Operation 132 (Line: 762) - ungroup.  Status: accepted
+Info:  SVF Operation 133 (Line: 766) - ungroup.  Status: accepted
+Info:  SVF Operation 134 (Line: 770) - ungroup.  Status: accepted
+Info:  SVF Operation 135 (Line: 774) - ungroup.  Status: accepted
+Info:  SVF Operation 136 (Line: 778) - ungroup.  Status: accepted
+Info:  SVF Operation 137 (Line: 782) - ungroup.  Status: accepted
+Info:  SVF Operation 138 (Line: 786) - ungroup.  Status: accepted
+guide_reg_merging 171 (Line: 1044)  trivial merge
+guide_reg_merging 172 (Line: 1049)  trivial merge
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/DP_OP_173J1_122_2250 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/DP_OP_174J1_123_2250 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/DP_OP_175J1_124_100 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/DP_OP_176J1_125_2250 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/DP_OP_177J1_126_2250 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/div_22 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP/mult_x_21 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/Integer_Clock_Divider_0/DP_OP_14J1_130_6507 SUCCEEDED.
+Info:  Pre-verification of Ref:/WORK/SYS_TOP_RSOP_172/DP_OP_178J1_127_4204 SUCCEEDED.
